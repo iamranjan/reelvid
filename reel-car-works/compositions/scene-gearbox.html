@@ -1,0 +1,178 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #2f574b;
+      font-family: "Poppins", sans-serif;
+    }
+    #gb-world {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #gb-pill-wrap {
+      position: absolute;
+      top: 525px;
+      left: 190px;
+      width: 700px;
+      text-align: center;
+      pointer-events: none;
+    }
+    .gb-pill {
+      display: inline-block;
+      padding: 12px 34px;
+      border-radius: 999px;
+      background: #f3df2d;
+      border: 5px solid #181818;
+      box-shadow: 0 7px 0 rgba(24, 24, 24, 0.35);
+      color: #181818;
+      font-weight: 800;
+      font-size: 40px;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-gearbox" data-width="1080" data-height="1920">
+    <div id="gb-world" data-layout-allow-overflow="true">
+      <svg id="gb-svg" viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+        <!-- Calm slate-teal backdrop -->
+        <rect x="0" y="0" width="1080" height="1920" fill="#325d50" />
+        <rect x="0" y="0" width="1080" height="620" fill="#4f8379" />
+        <!-- Gearbox housing frame (clean upper box) -->
+        <rect x="108" y="610" width="864" height="430" rx="40" fill="#233631" stroke="#181818" stroke-width="10" />
+        <rect x="132" y="634" width="816" height="382" rx="30" fill="#2f443e" stroke="#f3df2d" stroke-width="4" opacity="0.32" />
+
+        <!-- Subtle directional arrows showing up-down -> spin -->
+        <g stroke="#59ebb7" stroke-width="9" stroke-linecap="round" fill="none">
+          <line x1="205" y1="755" x2="205" y2="875" />
+          <polygon points="205,735 188,766 222,766" fill="#59ebb7" stroke="none" />
+          <polygon points="205,895 188,864 222,864" fill="#59ebb7" stroke="none" />
+        </g>
+
+        <!-- Meshing Gear container populated by crisp SVG paths (centered cleanly inside y=634..1016!) -->
+        <g id="gb-gear-1"></g>
+        <g id="gb-gear-2"></g>
+        <g id="gb-gear-3"></g>
+
+        <!-- Output shaft bar -->
+        <rect x="780" y="803" width="195" height="38" rx="10" fill="#9ea6a4" stroke="#181818" stroke-width="6" />
+        <path d="M905 762 L958 822 L905 882" fill="none" stroke="#f3df2d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Analog semicircular Torque / Power Gauge (cleanly BELOW housing, zero overlap, y <= 1248!) -->
+        <g id="gb-gauge-wrap" transform="translate(0, -28)">
+          <g id="gb-gauge">
+            <path d="M360 1215 A180 180 0 0 1 720 1215 Z" fill="#f5efe2" stroke="#181818" stroke-width="8" stroke-linejoin="round" />
+            <!-- Color arc bands: green -> yellow -> orange-red -->
+            <path d="M402 1198 A138 138 0 0 1 486 1084" fill="none" stroke="#59ebb7" stroke-width="24" stroke-linecap="round" />
+            <path d="M500 1078 A138 138 0 0 1 584 1080" fill="none" stroke="#f3df2d" stroke-width="24" stroke-linecap="round" />
+            <path d="M598 1086 A138 138 0 0 1 678 1198" fill="none" stroke="#dc6e21" stroke-width="24" stroke-linecap="round" />
+            <text x="424" y="1194" text-anchor="middle" font-size="34" font-weight="800" fill="#181818" font-family="Poppins, sans-serif">L</text>
+            <text x="656" y="1194" text-anchor="middle" font-size="34" font-weight="800" fill="#181818" font-family="Poppins, sans-serif">H</text>
+            <!-- Gauge needle -->
+            <g id="gb-needle">
+              <line x1="540" y1="1208" x2="424" y2="1142" stroke="#181818" stroke-width="13" stroke-linecap="round" />
+              <line x1="540" y1="1208" x2="424" y2="1142" stroke="#d94336" stroke-width="6" stroke-linecap="round" />
+              <circle cx="540" cy="1208" r="20" fill="#181818" />
+              <circle cx="540" cy="1208" r="9" fill="#f3df2d" />
+            </g>
+            <text x="540" y="1264" text-anchor="middle" font-size="34" font-weight="800" fill="#f3df2d" stroke="#181818" stroke-width="7" paint-order="stroke fill" font-family="Poppins, sans-serif">POWER</text>
+          </g>
+        </g>
+      </svg>
+
+      <div id="gb-pill-wrap" data-layout-allow-overlap="true">
+        <span id="gb-pill-main" class="gb-pill">Up-Down → Spin</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Deterministic crisp gear tooth builder (runs once at mount, pure math!)
+    function buildGear(el, cx, cy, outerR, innerR, teeth, fill, hubFill) {
+      const ns = "http://www.w3.org/2000/svg";
+      let d = "";
+      const step = (Math.PI * 2) / teeth;
+      for (let i = 0; i < teeth; i++) {
+        const a0 = i * step;
+        const a1 = a0 + step * 0.18;
+        const a2 = a0 + step * 0.34;
+        const a3 = a0 + step * 0.62;
+        const a4 = a0 + step * 0.78;
+        const pts = [
+          [cx + Math.cos(a0) * innerR, cy + Math.sin(a0) * innerR],
+          [cx + Math.cos(a1) * innerR, cy + Math.sin(a1) * innerR],
+          [cx + Math.cos(a2) * outerR, cy + Math.sin(a2) * outerR],
+          [cx + Math.cos(a3) * outerR, cy + Math.sin(a3) * outerR],
+          [cx + Math.cos(a4) * innerR, cy + Math.sin(a4) * innerR],
+        ];
+        pts.forEach(([x, y], j) => {
+          d += (i === 0 && j === 0 ? "M" : "L") + x.toFixed(1) + "," + y.toFixed(1) + " ";
+        });
+      }
+      d += "Z";
+      const path = document.createElementNS(ns, "path");
+      path.setAttribute("d", d);
+      path.setAttribute("fill", fill);
+      path.setAttribute("stroke", "#181818");
+      path.setAttribute("stroke-width", "7");
+      path.setAttribute("stroke-linejoin", "round");
+      el.appendChild(path);
+
+      const mid = document.createElementNS(ns, "circle");
+      mid.setAttribute("cx", cx);
+      mid.setAttribute("cy", cy);
+      mid.setAttribute("r", (innerR * 0.62).toFixed(1));
+      mid.setAttribute("fill", hubFill);
+      mid.setAttribute("stroke", "#181818");
+      mid.setAttribute("stroke-width", "6");
+      el.appendChild(mid);
+
+      // 4 spoke holes for clear visible spin
+      for (let s = 0; s < 4; s++) {
+        const ang = (s * Math.PI) / 2;
+        const hx = cx + Math.cos(ang) * innerR * 0.36;
+        const hy = cy + Math.sin(ang) * innerR * 0.36;
+        const hole = document.createElementNS(ns, "circle");
+        hole.setAttribute("cx", hx.toFixed(1));
+        hole.setAttribute("cy", hy.toFixed(1));
+        hole.setAttribute("r", (innerR * 0.13).toFixed(1));
+        hole.setAttribute("fill", "#233631");
+        hole.setAttribute("stroke", "#181818");
+        hole.setAttribute("stroke-width", "4");
+        el.appendChild(hole);
+      }
+
+      const bolt = document.createElementNS(ns, "circle");
+      bolt.setAttribute("cx", cx);
+      bolt.setAttribute("cy", cy);
+      bolt.setAttribute("r", "18");
+      bolt.setAttribute("fill", "#f5efe2");
+      bolt.setAttribute("stroke", "#181818");
+      bolt.setAttribute("stroke-width", "5");
+      el.appendChild(bolt);
+    }
+
+    buildGear(document.getElementById("gb-gear-1"), 360, 815, 114, 86, 12, "#e3b544", "#c9962b");
+    buildGear(document.getElementById("gb-gear-2"), 548, 760, 96, 72, 10, "#59ebb7", "#43b88e");
+    buildGear(document.getElementById("gb-gear-3"), 726, 822, 124, 96, 14, "#dc6e21", "#b05315");
+
+    const tl = gsap.timeline({ paused: true });
+    // Whip-pan entry
+    tl.fromTo("#gb-world", { x: 1080, filter: "blur(10px)" }, { x: 0, filter: "blur(0px)", duration: 0.30, ease: "power3.out" }, 0);
+    tl.fromTo("#gb-pill-main", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2.2)" }, 0.32);
+
+    // Accurate meshing rotations (opposite directions scaled by tooth ratio!)
+    tl.fromTo("#gb-gear-1", { rotation: 0 }, { rotation: 360, duration: 4.5, ease: "none", svgOrigin: "360 815" }, 0);
+    tl.fromTo("#gb-gear-2", { rotation: 18 }, { rotation: 18 - (360 * 12) / 10, duration: 4.5, ease: "none", svgOrigin: "548 760" }, 0);
+    tl.fromTo("#gb-gear-3", { rotation: 0 }, { rotation: (360 * 12) / 14, duration: 4.5, ease: "none", svgOrigin: "726 822" }, 0);
+
+    // Analog gauge needle sweeps up smoothly on "Gearbox power control karta hai"
+    tl.fromTo("#gb-gauge", { opacity: 0, y: 28, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "back.out(1.8)", transformOrigin: "50% 50%" }, 0.55);
+    tl.fromTo("#gb-needle", { rotation: 0 }, { rotation: 118, duration: 1.5, ease: "power2.inOut", svgOrigin: "540 1208" }, 2.35);
+
+    // Whip-pan exit into payoff car cruising!
+    tl.to("#gb-world", { x: -1120, filter: "blur(10px)", duration: 0.28, ease: "power3.in" }, 4.22);
+
+    window.__timelines["scene-gearbox"] = tl;
+  </script>
+</template>

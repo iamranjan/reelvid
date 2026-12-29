@@ -1,0 +1,192 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #87b7c0;
+      font-family: "Poppins", sans-serif;
+    }
+    #po-world {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #po-badge-wrap {
+      position: absolute;
+      top: 520px;
+      left: 190px;
+      width: 700px;
+      text-align: center;
+      pointer-events: none;
+    }
+    .po-pill {
+      display: inline-block;
+      padding: 14px 40px;
+      border-radius: 999px;
+      background: #f3df2d;
+      border: 6px solid #181818;
+      box-shadow: 0 9px 0 rgba(24, 24, 24, 0.35);
+      color: #181818;
+      font-weight: 800;
+      font-size: 46px;
+      letter-spacing: -0.01em;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-payoff" data-width="1080" data-height="1920">
+    <div id="po-world" data-layout-allow-overflow="true">
+      <svg id="po-svg" viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+        <!-- Daylight sky -->
+        <rect x="0" y="0" width="1080" height="1080" fill="#88b8c1" />
+        <rect x="0" y="0" width="1080" height="460" fill="#78aab5" opacity="0.55" />
+
+        <!-- Sun -->
+        <circle cx="885" cy="180" r="68" fill="#f7e272" opacity="0.88" stroke="#181818" stroke-width="4" />
+
+        <!-- Scrolling parallax clouds -->
+        <g id="po-clouds" fill="#f5efe2" stroke="#181818" stroke-width="3">
+          <path d="M120 220 C120 190 155 180 180 196 C200 162 252 162 272 196 C296 184 330 198 328 224 C330 246 306 256 282 256 L152 256 C128 256 118 242 120 220 Z" />
+          <path d="M720 715 C720 692 752 682 772 694 C788 666 838 666 854 694 C878 684 908 696 906 718 C908 738 886 746 864 746 L748 746 C728 746 718 734 720 715 Z" />
+        </g>
+
+        <!-- Distant rolling hills & trees (parallax layer) -->
+        <g id="po-bg">
+          <path d="M-200 1090 Q120 870 420 1040 Q740 830 1120 1040 Q1420 870 1760 1090 L1760 1160 L-200 1160 Z" fill="#7aa677" stroke="#181818" stroke-width="5" />
+          <!-- Trees & terracotta houses scrolling right -> left -->
+          <g>
+            <rect x="190" y="960" width="22" height="120" fill="#7d5232" stroke="#181818" stroke-width="4" />
+            <circle cx="201" cy="925" r="56" fill="#4b806d" stroke="#181818" stroke-width="5" />
+            <rect x="520" y="925" width="160" height="150" fill="#e6d3b3" stroke="#181818" stroke-width="5" />
+            <polygon points="498,928 600,852 702,928" fill="#a3512c" stroke="#181818" stroke-width="5" stroke-linejoin="round" />
+            <rect x="572" y="988" width="54" height="86" fill="#4b806d" stroke="#181818" stroke-width="4" />
+            <rect x="920" y="965" width="22" height="115" fill="#7d5232" stroke="#181818" stroke-width="4" />
+            <circle cx="931" cy="930" r="52" fill="#639a74" stroke="#181818" stroke-width="5" />
+            <rect x="1240" y="932" width="145" height="145" fill="#e6d3b3" stroke="#181818" stroke-width="5" />
+            <polygon points="1222,934 1312,866 1404,934" fill="#995533" stroke="#181818" stroke-width="5" stroke-linejoin="round" />
+          </g>
+        </g>
+
+        <!-- Road -->
+        <rect x="0" y="1075" width="1080" height="845" fill="#c9ad85" />
+        <rect x="0" y="1285" width="1080" height="635" fill="#8f7c61" />
+        <line x1="0" y1="1285" x2="1080" y2="1285" stroke="#181818" stroke-width="6" />
+
+        <!-- Scrolling road stripes -->
+        <g id="po-dashes" fill="#f3e6c9">
+          <rect x="0" y="1408" width="140" height="18" rx="6" />
+          <rect x="240" y="1408" width="140" height="18" rx="6" />
+          <rect x="480" y="1408" width="140" height="18" rx="6" />
+          <rect x="720" y="1408" width="140" height="18" rx="6" />
+          <rect x="960" y="1408" width="140" height="18" rx="6" />
+          <rect x="1200" y="1408" width="140" height="18" rx="6" />
+          <rect x="1440" y="1408" width="140" height="18" rx="6" />
+        </g>
+
+        <!-- Speed wind ribbons -->
+        <g id="po-speed" stroke="#59ebb7" stroke-width="10" stroke-linecap="round" opacity="0.9">
+          <line x1="90" y1="1065" x2="225" y2="1065" />
+          <line x1="40" y1="1150" x2="180" y2="1150" />
+          <line x1="875" y1="1095" x2="995" y2="1095" />
+        </g>
+
+        <!-- Cheerful cel-shaded hero teal car! -->
+        <g id="po-car">
+          <!-- Shadow -->
+          <ellipse cx="545" cy="1346" rx="295" ry="26" fill="rgba(24,24,24,0.28)" />
+
+          <!-- Exhaust puffs -->
+          <g id="po-puff">
+            <circle cx="235" cy="1265" r="18" fill="#efe9dc" stroke="#181818" stroke-width="4" />
+            <circle cx="195" cy="1250" r="24" fill="#dfd8c9" stroke="#181818" stroke-width="4" />
+            <circle cx="145" cy="1230" r="20" fill="#efe9dc" stroke="#181818" stroke-width="4" />
+          </g>
+
+          <!-- Exhaust tailpipe -->
+          <rect x="255" y="1255" width="38" height="22" rx="6" fill="#7c8784" stroke="#181818" stroke-width="5" />
+
+          <!-- Main Teal Car Body -->
+          <path d="M275 1235 L292 1152 Q302 1126 334 1124 L402 1120 L452 1038 Q468 1014 504 1014 L670 1014 Q712 1014 736 1052 L772 1118 L830 1132 Q866 1142 868 1185 L868 1248 Q868 1272 838 1272 L298 1272 Q272 1272 275 1235 Z" fill="#4b806d" stroke="#181818" stroke-width="8" stroke-linejoin="round" />
+
+          <!-- Side racing stripe -->
+          <rect x="284" y="1200" width="576" height="22" fill="#f3df2d" stroke="#181818" stroke-width="4" />
+
+          <!-- Windows -->
+          <path d="M468 1044 L585 1044 L585 1124 L424 1124 Z" fill="#d4ecf2" stroke="#181818" stroke-width="6" stroke-linejoin="round" />
+          <path d="M604 1044 L670 1044 Q696 1044 714 1072 L744 1124 L604 1124 Z" fill="#d4ecf2" stroke="#181818" stroke-width="6" stroke-linejoin="round" />
+          <!-- Window sheen -->
+          <line x1="485" y1="1062" x2="458" y2="1108" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+          <line x1="635" y1="1062" x2="616" y2="1108" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+
+          <!-- Headlight & Taillight -->
+          <ellipse cx="860" cy="1178" rx="14" ry="22" fill="#fff799" stroke="#181818" stroke-width="5" />
+          <rect x="275" y="1164" width="18" height="32" rx="6" fill="#d94336" stroke="#181818" stroke-width="4" />
+          <!-- Door handle -->
+          <rect x="562" y="1158" width="42" height="12" rx="6" fill="#181818" />
+
+          <!-- Wheel arches -->
+          <circle cx="408" cy="1272" r="78" fill="#1f2926" />
+          <circle cx="728" cy="1272" r="78" fill="#1f2926" />
+
+          <!-- Rotating spoked wheels -->
+          <g id="po-wheel-l">
+            <circle cx="408" cy="1272" r="66" fill="#2d2926" stroke="#181818" stroke-width="7" />
+            <circle cx="408" cy="1272" r="40" fill="#e6dfd1" stroke="#181818" stroke-width="5" />
+            <line x1="408" y1="1232" x2="408" y2="1312" stroke="#181818" stroke-width="6" />
+            <line x1="368" y1="1272" x2="448" y2="1272" stroke="#181818" stroke-width="6" />
+            <circle cx="408" cy="1272" r="14" fill="#f3df2d" stroke="#181818" stroke-width="4" />
+          </g>
+          <g id="po-wheel-r">
+            <circle cx="728" cy="1272" r="66" fill="#2d2926" stroke="#181818" stroke-width="7" />
+            <circle cx="728" cy="1272" r="40" fill="#e6dfd1" stroke="#181818" stroke-width="5" />
+            <line x1="728" y1="1232" x2="728" y2="1312" stroke="#181818" stroke-width="6" />
+            <line x1="688" y1="1272" x2="768" y2="1272" stroke="#181818" stroke-width="6" />
+            <circle cx="728" cy="1272" r="14" fill="#f3df2d" stroke="#181818" stroke-width="4" />
+          </g>
+        </g>
+      </svg>
+
+      <!-- Final payoff badge (inside safe zone!) -->
+      <div id="po-badge-wrap" data-layout-allow-overlap="true">
+        <span id="po-pill" class="po-pill">4 Strokes = Go!</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Whip-pan entry
+    tl.fromTo("#po-world", { x: 1080, filter: "blur(10px)" }, { x: 0, filter: "blur(0px)", duration: 0.30, ease: "power3.out" }, 0);
+
+    // Scrolling background & road stripes for lively speed feel
+    tl.fromTo("#po-clouds", { x: 30 }, { x: -75, duration: 3.26, ease: "none" }, 0);
+    tl.fromTo("#po-bg", { x: 0 }, { x: -420, duration: 3.26, ease: "none" }, 0);
+    tl.fromTo("#po-dashes", { x: 0 }, { x: -520, duration: 3.26, ease: "none" }, 0);
+
+    // Spinning spoked wheels
+    tl.fromTo("#po-wheel-l", { rotation: 0 }, { rotation: 980, duration: 3.26, ease: "none", svgOrigin: "408 1272" }, 0);
+    tl.fromTo("#po-wheel-r", { rotation: 0 }, { rotation: 980, duration: 3.26, ease: "none", svgOrigin: "728 1272" }, 0);
+
+    // Cheerful gentle car bounce + forward rush on "car bhaagti hai!"
+    tl.fromTo("#po-car", { x: -40, y: 0 }, { x: 55, y: -8, duration: 1.5, ease: "sine.inOut" }, 0.1);
+    tl.to("#po-car", { x: 120, y: 0, duration: 1.5, ease: "power2.out" }, 1.6);
+
+    // Exhaust puffs drift & pulse (single clean baseline + to tweens)
+    tl.set("#po-puff", { opacity: 0.9, x: 0, scale: 0.85, svgOrigin: "235 1265" }, 0);
+    tl.to("#po-puff", { opacity: 0.45, x: -58, scale: 1.25, duration: 1.25, ease: "power1.out", svgOrigin: "235 1265" }, 0.2);
+    tl.to("#po-puff", { opacity: 0.85, x: -18, scale: 0.95, duration: 0.35, ease: "none", svgOrigin: "235 1265" }, 1.48);
+    tl.to("#po-puff", { opacity: 0.55, x: -72, scale: 1.25, duration: 1.3, ease: "power1.out", svgOrigin: "235 1265" }, 1.85);
+
+    // Speed lines sweep across
+    tl.set("#po-speed", { x: 90, opacity: 0.9 }, 0);
+    tl.to("#po-speed", { x: -160, opacity: 0.35, duration: 1.35, ease: "none" }, 0.15);
+    tl.to("#po-speed", { x: 60, opacity: 0.9, duration: 0.15, ease: "none" }, 1.52);
+    tl.to("#po-speed", { x: -140, opacity: 0.72, duration: 1.45, ease: "none" }, 1.70);
+
+    // Final payoff badge holds cleanly for > 2.0s!
+    tl.fromTo("#po-pill", { opacity: 0, scale: 0.6, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "back.out(2.4)" }, 1.05);
+
+    window.__timelines["scene-payoff"] = tl;
+  </script>
+</template>

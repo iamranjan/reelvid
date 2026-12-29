@@ -1,0 +1,719 @@
+{
+  "version": 1,
+  "historyId": "dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2",
+  "currentRevision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+  "pendingChanges": false,
+  "files": {
+    "assets/audio/boom_power.wav": {
+      "hash": "4b8d15841d3c7e83e199f71e3019a51a3a5ee30706dfd3d7303a0fd6d2372b79",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/4b/4b8d15841d3c7e83e199f71e3019a51a3a5ee30706dfd3d7303a0fd6d2372b79"
+    },
+    "assets/audio/pop_01.wav": {
+      "hash": "dd7eb9bdf9cbcc2b33046ea01a9a9665657fc891f8b4eff4f54aaaef85489fe2",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/dd/dd7eb9bdf9cbcc2b33046ea01a9a9665657fc891f8b4eff4f54aaaef85489fe2"
+    },
+    "assets/audio/pop_02.wav": {
+      "hash": "2a0d5c8b8d8b3448fb250b7f0f04666c9aeb93b30a5eec243162ec2c858262a9",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/2a/2a0d5c8b8d8b3448fb250b7f0f04666c9aeb93b30a5eec243162ec2c858262a9"
+    },
+    "assets/audio/spark_snap.wav": {
+      "hash": "262d956a4d2219eb1ee6f263e5c3bc36f324bf4049fc04e328072fbc213e6830",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/26/262d956a4d2219eb1ee6f263e5c3bc36f324bf4049fc04e328072fbc213e6830"
+    },
+    "assets/audio/thud_fail.wav": {
+      "hash": "2781542eba211681d89f5c22df738a491cffec6681923525db4f504907ddc036",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/27/2781542eba211681d89f5c22df738a491cffec6681923525db4f504907ddc036"
+    },
+    "assets/audio/tick_badge.wav": {
+      "hash": "1819d179361a31d2aeb665275b9609e13b97a6f8e3c07e900d7addb85cef5397",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/18/1819d179361a31d2aeb665275b9609e13b97a6f8e3c07e900d7addb85cef5397"
+    },
+    "assets/audio/vo_raw.mp3": {
+      "hash": "2189fff303431f5584dd2b6ad6f2d967ba9a81bcbcde515ae1e9b2d044c0c877",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/21/2189fff303431f5584dd2b6ad6f2d967ba9a81bcbcde515ae1e9b2d044c0c877"
+    },
+    "assets/audio/whoosh_01.wav": {
+      "hash": "c3f9ed05cd9c7e2c18ccc5800f9e4df5f16b36ce7e50aaa2c0964cde35206869",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/c3/c3f9ed05cd9c7e2c18ccc5800f9e4df5f16b36ce7e50aaa2c0964cde35206869"
+    },
+    "assets/audio/whoosh_02.wav": {
+      "hash": "a9e8e24b4a6c4c8cdabf4ca1ca5c977d5f72d804b43a009f679ad304c7fe859e",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/a9/a9e8e24b4a6c4c8cdabf4ca1ca5c977d5f72d804b43a009f679ad304c7fe859e"
+    },
+    "assets/transcript.json": {
+      "hash": "81d22054b76ff93c4b88fa2a7519d540bce822e9b73d5b2e99820c147bbf940c",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/81/81d22054b76ff93c4b88fa2a7519d540bce822e9b73d5b2e99820c147bbf940c"
+    },
+    "assets/whisper_raw.json": {
+      "hash": "4d85b38844776550a0d62e947deaa8f0bd3f2bb40c14ea5ccae57b870dbbf08c",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/4d/4d85b38844776550a0d62e947deaa8f0bd3f2bb40c14ea5ccae57b870dbbf08c"
+    },
+    "compositions/captions.html": {
+      "hash": "4935640649b4431df0f323cb27c6aa18e873cd6ed5c4bfa373577caffc91a410",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/49/4935640649b4431df0f323cb27c6aa18e873cd6ed5c4bfa373577caffc91a410"
+    },
+    "compositions/scene-engine.html": {
+      "hash": "e4767aa1df84f942828a8cb82af6ae418d6f7a6f82a23403db6f8492ba1b3a79",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/e4/e4767aa1df84f942828a8cb82af6ae418d6f7a6f82a23403db6f8492ba1b3a79"
+    },
+    "compositions/scene-gearbox.html": {
+      "hash": "d8c234c322cc84295d135b86c382c0ed066c76fdcdc45a8ed127d2f64cb31906",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/d8/d8c234c322cc84295d135b86c382c0ed066c76fdcdc45a8ed127d2f64cb31906"
+    },
+    "compositions/scene-hook.html": {
+      "hash": "4af8135b8bf31cdf44faa6f3220bd83ae82d7918852df44c7dcb04ed9a4a9641",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/4a/4af8135b8bf31cdf44faa6f3220bd83ae82d7918852df44c7dcb04ed9a4a9641"
+    },
+    "compositions/scene-payoff.html": {
+      "hash": "d62173224bca33029f87d1f4e380bb43e7c1e3f9dbabfd9bf81cc511f6488f2a",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/d6/d62173224bca33029f87d1f4e380bb43e7c1e3f9dbabfd9bf81cc511f6488f2a"
+    },
+    "index.html": {
+      "hash": "a40dc99703c3846b2b31e15ab1250864cbf52756b2154e6567a02e2225e965ac",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/a4/a40dc99703c3846b2b31e15ab1250864cbf52756b2154e6567a02e2225e965ac"
+    },
+    "assets/audio/bed_warm.wav": {
+      "hash": "f6072983f8b63208d1c7a09d6475e826079560522099a5e4a81e076d51e9147d",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/f6/f6072983f8b63208d1c7a09d6475e826079560522099a5e4a81e076d51e9147d"
+    },
+    "assets/audio/vo.wav": {
+      "hash": "3288c4bd61c0949cdaa6a05e7eb8faa1c155d8ccd7cd9d2ba08b152af4053b8a",
+      "content": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/32/3288c4bd61c0949cdaa6a05e7eb8faa1c155d8ccd7cd9d2ba08b152af4053b8a"
+    }
+  },
+  "revisions": {
+    "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798524210401,
+      "endedAt": 1798524210415,
+      "files": {
+        "compositions/captions.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/5a/5a6f3f3f291adf7add962e0b3f771da8eca98045fbb2a7ae5385f82e321a4c07",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/49/4935640649b4431df0f323cb27c6aa18e873cd6ed5c4bfa373577caffc91a410"
+        },
+        "compositions/scene-engine.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/87/8745e6a2284f10336a5965603c118f800befa6a1291d259fbed1684c48e21cd1",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/90/905e1ca74118e547e9b15f732fe8c811282c2b1ad78ff6cbadddcd81c50d7ee9"
+        },
+        "compositions/scene-gearbox.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/45/450abb57f659c215945a2e65506752eb9a80d487aacb282b0a11b80b9fd4d6f2",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/65/654c526097b3b482cff9252b638adcf151e483c172ea424ca24234bc1b7d6fb2"
+        },
+        "compositions/scene-hook.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/e0/e0e3690fd34f47a4746b5c63e3020338c2430f1ff61d569b8c1bc5198a2b13c9",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/2e/2ed286bc1788f7aa9f202ea37fc0de0f8477d29525770379140687c94e14de30"
+        },
+        "compositions/scene-payoff.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/3b/3baaaa92fa947c1414c829402c0e0301282f69406d5e377a28ae0a065ad7d4f7",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/f9/f9422c935ebbb37738ae82bdd1222112037fcc7299f08d26bdf6eeae1d61c356"
+        }
+      }
+    },
+    "bfb8cde1-5918-4203-a324-50c12cf34504": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798524554162,
+      "endedAt": 1798524554185,
+      "files": {
+        "compositions/scene-engine.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/90/905e1ca74118e547e9b15f732fe8c811282c2b1ad78ff6cbadddcd81c50d7ee9",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/e4/e4767aa1df84f942828a8cb82af6ae418d6f7a6f82a23403db6f8492ba1b3a79"
+        },
+        "compositions/scene-gearbox.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/65/654c526097b3b482cff9252b638adcf151e483c172ea424ca24234bc1b7d6fb2",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/d8/d8c234c322cc84295d135b86c382c0ed066c76fdcdc45a8ed127d2f64cb31906"
+        },
+        "compositions/scene-hook.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/2e/2ed286bc1788f7aa9f202ea37fc0de0f8477d29525770379140687c94e14de30",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/4a/4af8135b8bf31cdf44faa6f3220bd83ae82d7918852df44c7dcb04ed9a4a9641"
+        },
+        "compositions/scene-payoff.html": {
+          "before": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/f9/f9422c935ebbb37738ae82bdd1222112037fcc7299f08d26bdf6eeae1d61c356",
+          "after": "/home/antigravity/.cache/hyperframes/history/dbd6da0d-3fae-4c1d-8d55-2bf0466c34c2/blobs/d6/d62173224bca33029f87d1f4e380bb43e7c1e3f9dbabfd9bf81cc511f6488f2a"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+      "id": "2886a090-5202-449e-b21a-032fc56c0b5b"
+    },
+    "revisions": {
+      "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5": [
+        {
+          "id": "c315112b-d22a-47f7-99fd-ada3928afcb2",
+          "scope": "project",
+          "report": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/checks/c315112b-d22a-47f7-99fd-ada3928afcb2.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "faces": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798524219029,
+          "contentHash": "d91c4e23df4bed1f78fb7797926569ba8a311a3a30f7c8dfe4363676e525c4cb",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "bfb8cde1-5918-4203-a324-50c12cf34504": [
+        {
+          "id": "2886a090-5202-449e-b21a-032fc56c0b5b",
+          "scope": "project",
+          "report": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/checks/2886a090-5202-449e-b21a-032fc56c0b5b.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "faces": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798524562403,
+          "contentHash": "3c578dbe492ede11c9bee4c50d746bb05685f4007ef4067d01cf77688f3db371",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "66f8ce0b-ce28-463b-9fdb-4adc2cfb7248",
+        "scope": "project",
+        "report": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/checks/66f8ce0b-ce28-463b-9fdb-4adc2cfb7248.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798523930909,
+        "contentHash": "bd5a60d4d5250b8af3a97c253aaa28ef91f3c96b25b97c2f6e6190daac2eb8ac",
+        "revision": null,
+        "inputFingerprint": "64d5e248b2cb46e06ffc00befc281ca5b08d7d91d950db4692e0b557ea8e2b90",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+      "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-10"
+    },
+    "revisions": {
+      "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5": [
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-0",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-00-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277243,
+          "contentHash": "13f7dfc59436104540a17385a13181333c332fabad8dea006db0950c8e827f01",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-1",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-01-at-5.2s.png",
+          "time": 5.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277243,
+          "contentHash": "846f16cc2c5a842b6d7514e407114249b4750e71d151a983b98d1f0ecab490a7",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-2",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-02-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277243,
+          "contentHash": "ce2ed4dbf339cb22e598bcab8c1f45eb519bd106d6f0b2b431423a5959b96c67",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-3",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-03-at-12.5s.png",
+          "time": 12.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277243,
+          "contentHash": "c88421ca0c1f3f1b2ee17593d82a8a1cf0f7c8b9706b4c914cf49358ac0e71d6",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-4",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-04-at-15.2s.png",
+          "time": 15.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277244,
+          "contentHash": "be3ceed0bea2769bf4631f96a71147b56a097ed7912e067945fd47a70c945ed6",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-5",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-05-at-17.2s.png",
+          "time": 17.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277244,
+          "contentHash": "a9bc7de322f7f18eec24c9beb7c5ea55debd4131983e2d91fddd141a52ec9fed",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-6",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-06-at-18.7s.png",
+          "time": 18.7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277244,
+          "contentHash": "f801df58e1e92455cc010118e8d02de9f502af9097eddab08988a1ebe9e7063e",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-7",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-07-at-21.2s.png",
+          "time": 21.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277244,
+          "contentHash": "dc5a3caceace57b336ba56b40681a9fb59b436e33a18afdb07ad4ab15c4a6a88",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-8",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-08-at-24.8s.png",
+          "time": 24.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277244,
+          "contentHash": "e69c12b2e8b8d1e5b7c504f1134b02b63fc9736a3e200dce4b997120584010a2",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-9",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-09-at-29s.png",
+          "time": 29,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277244,
+          "contentHash": "d553f1255953542f9790946ba78cd270b84b7bb9d85d86093c0c055dc1439dda",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "49eaaf74-cd8a-4615-994f-1b97e0c8894c-10",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/b50d3d9c-4cd3-4703-8daf-30d81318262c/frame-10-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524277244,
+          "contentHash": "36cdec0d438e2782472c3c9e395bafd43189b083f9073a3a6abf812b54011af0",
+          "revision": "e5d38faa-d65f-4bc2-b37c-b3ff8d45d9a5",
+          "inputFingerprint": "86749079e70400054e48bb607d3f8a2bea60c46169389ce1e4771e789a300171",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "bfb8cde1-5918-4203-a324-50c12cf34504": [
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-0",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-00-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569656,
+          "contentHash": "8766ea334848a2db450ee5bc09e65d66b12d81a1df8ed221d029abe3fae7765d",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-1",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-01-at-3.4s.png",
+          "time": 3.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569656,
+          "contentHash": "21a3d400e27abef8430606fbc03a0625e8d6d3266dfd6d7f5e2db666d65bf769",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-2",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-02-at-5.2s.png",
+          "time": 5.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569656,
+          "contentHash": "332f3a4a5568432ce3d928ac6b5fd7e3b074d4aa878d0d6534f7c86e2a620792",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-3",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-03-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569656,
+          "contentHash": "850f01f241ff12ac9e6585b206f45ff70b35787e3ea45704ce8e2f79007a6f16",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-4",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-04-at-12.5s.png",
+          "time": 12.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569656,
+          "contentHash": "54302056b383137416b71d6cb1704db81839dcc478ad597ed4050e49b6bd5234",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-5",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-05-at-17.2s.png",
+          "time": 17.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569656,
+          "contentHash": "c602d508c40f4a4d944924270e933015f08dfb1d59ebf0242f9727c52fba8084",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-6",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-06-at-18.7s.png",
+          "time": 18.7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569657,
+          "contentHash": "73a8d675672faa68d6b3ca52271f116cdf2159996469becc072bfbd7d0436f51",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-7",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-07-at-21.2s.png",
+          "time": 21.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569657,
+          "contentHash": "4829051ef60ecf3a0046d047c7e073aecec74f6c040225f0c263d1e1495337da",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-8",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-08-at-24.8s.png",
+          "time": 24.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569657,
+          "contentHash": "5df67049481746d3cefa18b12854d35f53b5fcb799be6c7c1565b1371f297760",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-9",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-09-at-29s.png",
+          "time": 29,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569657,
+          "contentHash": "99ab6baa2b038c556f42cd5a10249c2eea5195ff7981777ce3369ce42facec12",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "cb7f126e-d763-47f3-ba2e-e32cd7c89b79-10",
+          "image": "/home/antigravity/iamranjan/reelvid/reel-car-works/.hyperframes/artifacts/snapshots/14a3a499-1437-488b-b5c7-b312a1311913/frame-10-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798524569657,
+          "contentHash": "ccfb8d7ef9cfc93bb646ad25d56984b46a8accacd059badce7e24d4fbcd88b21",
+          "revision": "bfb8cde1-5918-4203-a324-50c12cf34504",
+          "inputFingerprint": "e1296c71b030bafd3a95e60612a8a60fafeaf5600c8ee9b4bce43b9e163a48ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

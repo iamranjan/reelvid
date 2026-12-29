@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"brandTeal","type":"color","label":"Hero Car Teal","default":"#4b806d"},
+    {"id":"accentYellow","type":"color","label":"Highlight Yellow","default":"#f3df2d"},
+    {"id":"accentAir","type":"color","label":"Airflow Cyan","default":"#59ebb7"},
+    {"id":"accentHeat","type":"color","label":"Combustion Orange","default":"#dc6e21"},
+    {"id":"ink","type":"color","label":"Ink Outline","default":"#181818"}
+  ]'
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920, initial-scale=1" />
+    <title>Car Kaise Chalti Hai? — 30s Vertical Reel</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #84b4bd;
+        font-family: "Poppins", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #84b4bd;
+      }
+      /* Decorative bottom-edge progress bar matching style-sheet.md */
+      #progress-wrap {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 44px;
+        pointer-events: none;
+        z-index: 90;
+      }
+      #progress-track {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 7px;
+        background: rgba(24, 24, 24, 0.25);
+      }
+      #progress-fill {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 1080px;
+        height: 7px;
+        background: #f2db17;
+        transform-origin: left center;
+      }
+      #progress-car {
+        position: absolute;
+        left: -26px;
+        bottom: 5px;
+        width: 56px;
+        height: 30px;
+      }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="30"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- Scene lane (track 1): back-to-back continuous story -->
+      <div
+        id="scene-hook"
+        class="clip"
+        data-composition-id="scene-hook"
+        data-composition-src="compositions/scene-hook.html"
+        data-start="0"
+        data-duration="8.00"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="position:absolute;inset:0;z-index:10;"
+      ></div>
+
+      <div
+        id="scene-engine"
+        class="clip"
+        data-composition-id="scene-engine"
+        data-composition-src="compositions/scene-engine.html"
+        data-start="8.00"
+        data-duration="14.24"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="position:absolute;inset:0;z-index:11;"
+      ></div>
+
+      <div
+        id="scene-gearbox"
+        class="clip"
+        data-composition-id="scene-gearbox"
+        data-composition-src="compositions/scene-gearbox.html"
+        data-start="22.24"
+        data-duration="4.50"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="position:absolute;inset:0;z-index:12;"
+      ></div>
+
+      <div
+        id="scene-payoff"
+        class="clip"
+        data-composition-id="scene-payoff"
+        data-composition-src="compositions/scene-payoff.html"
+        data-start="26.74"
+        data-duration="3.26"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="position:absolute;inset:0;z-index:13;"
+      ></div>
+
+      <!-- Captions lane (track 2): all Hinglish Whisper-timed word-by-word captions -->
+      <div
+        id="captions"
+        class="clip"
+        data-composition-id="captions"
+        data-composition-src="compositions/captions.html"
+        data-start="0"
+        data-duration="30"
+        data-track-index="2"
+        data-track-kind="captions"
+        data-width="1080"
+        data-height="1920"
+        style="position:absolute;inset:0;z-index:50;"
+      ></div>
+
+      <!-- Decorative bottom progress bar with tiny car icon -->
+      <div id="progress-wrap" data-layout-ignore="true">
+        <div id="progress-track"></div>
+        <div id="progress-fill"></div>
+        <svg id="progress-car" viewBox="0 0 64 34" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 21 L12 10 Q15 6 22 6 L40 6 Q46 6 50 11 L57 18 Q60 20 60 24 L4 24 Q4 21 6 21 Z" fill="#4b806d" stroke="#181818" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M16 10 L38 10 Q42 10 45 14 L14 14 Z" fill="#cfe9ee" stroke="#181818" stroke-width="2"/>
+          <circle cx="17" cy="25" r="6" fill="#2c2b29" stroke="#181818" stroke-width="2.5"/>
+          <circle cx="17" cy="25" r="2.2" fill="#f3df2d"/>
+          <circle cx="47" cy="25" r="6" fill="#2c2b29" stroke="#181818" stroke-width="2.5"/>
+          <circle cx="47" cy="25" r="2.2" fill="#f3df2d"/>
+        </svg>
+      </div>
+
+      <!-- Audio: Voiceover (track 3) -->
+      <audio id="aud-vo" class="clip" src="assets/audio/vo.wav" data-start="0" data-duration="29.55" data-track-index="3" data-volume="1.0"></audio>
+
+      <!-- Audio: Gentle warm bed (track 4) -->
+      <audio id="aud-bed" class="clip" src="assets/audio/bed_warm.wav" data-start="0" data-duration="30" data-track-index="4" data-volume="0.16" data-fade-in="0.25" data-fade-out="0.7"></audio>
+
+      <!-- Audio: Spot SFX synced 1 frame after visual hits (track 5, non-overlapping) -->
+      <audio id="sfx-pop1" class="clip" src="assets/audio/pop_01.wav" data-start="1.48" data-duration="0.11" data-track-index="5" data-volume="0.48"></audio>
+      <audio id="sfx-pop2" class="clip" src="assets/audio/pop_02.wav" data-start="1.82" data-duration="0.11" data-track-index="5" data-volume="0.48"></audio>
+      <audio id="sfx-push" class="clip" src="assets/audio/whoosh_01.wav" data-start="2.82" data-duration="0.32" data-track-index="5" data-volume="0.42"></audio>
+      <audio id="sfx-diy" class="clip" src="assets/audio/tick_badge.wav" data-start="4.68" data-duration="0.06" data-track-index="5" data-volume="0.44"></audio>
+      <audio id="sfx-fail" class="clip" src="assets/audio/thud_fail.wav" data-start="6.38" data-duration="0.42" data-track-index="5" data-volume="0.56"></audio>
+      <audio id="sfx-whip1" class="clip" src="assets/audio/whoosh_02.wav" data-start="7.72" data-duration="0.36" data-track-index="5" data-volume="0.48"></audio>
+      <audio id="sfx-engbadge" class="clip" src="assets/audio/tick_badge.wav" data-start="9.78" data-duration="0.06" data-track-index="5" data-volume="0.44"></audio>
+      <audio id="sfx-intake" class="clip" src="assets/audio/whoosh_01.wav" data-start="11.45" data-duration="0.32" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-spark" class="clip" src="assets/audio/spark_snap.wav" data-start="17.08" data-duration="0.14" data-track-index="5" data-volume="0.58"></audio>
+      <audio id="sfx-boom" class="clip" src="assets/audio/boom_power.wav" data-start="18.46" data-duration="0.38" data-track-index="5" data-volume="0.62"></audio>
+      <audio id="sfx-exhaust" class="clip" src="assets/audio/whoosh_02.wav" data-start="20.78" data-duration="0.36" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-whip2" class="clip" src="assets/audio/whoosh_01.wav" data-start="22.24" data-duration="0.32" data-track-index="5" data-volume="0.48"></audio>
+      <audio id="sfx-gear" class="clip" src="assets/audio/tick_badge.wav" data-start="23.74" data-duration="0.06" data-track-index="5" data-volume="0.42"></audio>
+      <audio id="sfx-gauge" class="clip" src="assets/audio/tick_badge.wav" data-start="25.32" data-duration="0.06" data-track-index="5" data-volume="0.42"></audio>
+      <audio id="sfx-whip3" class="clip" src="assets/audio/whoosh_02.wav" data-start="26.74" data-duration="0.36" data-track-index="5" data-volume="0.46"></audio>
+      <audio id="sfx-final" class="clip" src="assets/audio/pop_01.wav" data-start="28.56" data-duration="0.11" data-track-index="5" data-volume="0.50"></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(
+        "#progress-fill",
+        { scaleX: 0 },
+        { scaleX: 1, duration: 30, ease: "none" },
+        0
+      );
+      tl.fromTo(
+        "#progress-car",
+        { x: 0 },
+        { x: 1052, duration: 30, ease: "none" },
+        0
+      );
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

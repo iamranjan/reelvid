@@ -1,0 +1,328 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #4b806d;
+      font-family: "Poppins", sans-serif;
+    }
+    #en-world {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .en-pill-wrap {
+      position: absolute;
+      top: 525px;
+      left: 190px;
+      width: 700px;
+      text-align: center;
+      pointer-events: none;
+    }
+    .en-pill {
+      display: inline-block;
+      padding: 12px 34px;
+      border-radius: 999px;
+      border: 5px solid #181818;
+      box-shadow: 0 7px 0 rgba(24, 24, 24, 0.35);
+      font-weight: 800;
+      font-size: 40px;
+      letter-spacing: 0.01em;
+      color: #181818;
+      background: #f3df2d;
+      opacity: 0;
+    }
+    .en-pill.intake { background: #59ebb7; }
+    .en-pill.compress { background: #f3df2d; }
+    .en-pill.power { background: #dc6e21; color: #ffffff; }
+    .en-pill.exhaust { background: #dcd6c8; color: #181818; }
+    #en-note {
+      position: absolute;
+      top: 1140px;
+      left: 200px;
+      width: 680px;
+      text-align: center;
+      pointer-events: none;
+    }
+    .en-mini-tag {
+      display: inline-block;
+      padding: 10px 26px;
+      border-radius: 16px;
+      background: rgba(24, 24, 24, 0.78);
+      border: 3px solid #f3df2d;
+      color: #f3df2d;
+      font-size: 32px;
+      font-weight: 700;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-engine" data-width="1080" data-height="1920">
+    <div id="en-world" data-layout-allow-overflow="true">
+      <svg id="en-svg" viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+        <!-- Calm deep-sky/teal engine bay backdrop (keeps upper caption band high contrast!) -->
+        <rect x="0" y="0" width="1080" height="1920" fill="#3b6a5a" />
+        <rect x="0" y="0" width="1080" height="620" fill="#5b9188" />
+        <!-- Subtle blueprint grid lines inside engine bay -->
+        <g stroke="#ffffff" stroke-width="2" opacity="0.08" data-layout-ignore="true">
+          <line x1="0" y1="620" x2="1080" y2="620" />
+          <line x1="0" y1="840" x2="1080" y2="840" />
+          <line x1="0" y1="1060" x2="1080" y2="1060" />
+          <line x1="0" y1="1280" x2="1080" y2="1280" />
+          <line x1="0" y1="1500" x2="1080" y2="1500" />
+          <line x1="200" y1="620" x2="200" y2="1920" />
+          <line x1="540" y1="620" x2="540" y2="1920" />
+          <line x1="880" y1="620" x2="880" y2="1920" />
+        </g>
+
+        <!-- Hood frame rim around cutaway -->
+        <rect x="92" y="620" width="896" height="1010" rx="44" fill="#2c3e38" stroke="#181818" stroke-width="10" />
+        <rect x="116" y="644" width="848" height="962" rx="34" fill="#384d46" stroke="#f3df2d" stroke-width="4" opacity="0.35" />
+
+        <!-- Engine zoomable hero container (outer wrapper handles shake so zoom never overlaps!) -->
+        <g id="en-shake">
+        <g id="en-cam">
+          <!-- Intake & Exhaust manifold pipes -->
+          <path d="M110 745 L335 745 Q380 745 380 800 L380 845 L455 845 L455 775 Q455 685 355 685 L110 685 Z" fill="#5e9ea3" stroke="#181818" stroke-width="7" stroke-linejoin="round" />
+          <path d="M970 745 L745 745 Q700 745 700 800 L700 845 L625 845 L625 775 Q625 685 725 685 L970 685 Z" fill="#8b7d6b" stroke="#181818" stroke-width="7" stroke-linejoin="round" />
+
+          <!-- Outer cylinder engine block -->
+          <rect x="330" y="790" width="420" height="470" rx="22" fill="#7c8784" stroke="#181818" stroke-width="9" />
+          <!-- Cooling fins -->
+          <g fill="#5b6663" stroke="#181818" stroke-width="5">
+            <rect x="296" y="840" width="38" height="24" rx="6" />
+            <rect x="296" y="900" width="38" height="24" rx="6" />
+            <rect x="296" y="960" width="38" height="24" rx="6" />
+            <rect x="296" y="1020" width="38" height="24" rx="6" />
+            <rect x="746" y="840" width="38" height="24" rx="6" />
+            <rect x="746" y="900" width="38" height="24" rx="6" />
+            <rect x="746" y="960" width="38" height="24" rx="6" />
+            <rect x="746" y="1020" width="38" height="24" rx="6" />
+          </g>
+
+          <!-- Cylinder inner bore cavity -->
+          <rect x="380" y="828" width="320" height="398" rx="12" fill="#202624" stroke="#181818" stroke-width="7" />
+
+          <!-- Combustion chamber dynamic fill (colored by active stroke!) -->
+          <rect id="en-chamber-gas" x="384" y="832" width="312" height="120" rx="6" fill="#59ebb7" opacity="0.22" />
+
+          <!-- Air & Fuel droplets streaming in during Intake -->
+          <g id="en-air-stream" opacity="0">
+            <path d="M135 715 L350 715 Q410 715 415 775 L415 860" fill="none" stroke="#59ebb7" stroke-width="14" stroke-linecap="round" stroke-dasharray="28 18" />
+            <circle cx="430" cy="915" r="14" fill="#59ebb7" stroke="#181818" stroke-width="3" />
+            <circle cx="485" cy="960" r="12" fill="#f3df2d" stroke="#181818" stroke-width="3" />
+            <circle cx="535" cy="905" r="15" fill="#59ebb7" stroke="#181818" stroke-width="3" />
+            <circle cx="600" cy="948" r="11" fill="#f3df2d" stroke="#181818" stroke-width="3" />
+            <circle cx="458" cy="1015" r="12" fill="#59ebb7" stroke="#181818" stroke-width="3" />
+            <circle cx="565" cy="1025" r="13" fill="#f3df2d" stroke="#181818" stroke-width="3" />
+          </g>
+
+          <!-- Compression glow particles -->
+          <g id="en-compress-glow" opacity="0">
+            <circle cx="450" cy="885" r="18" fill="#f3df2d" opacity="0.85" />
+            <circle cx="540" cy="870" r="22" fill="#f7a928" opacity="0.85" />
+            <circle cx="628" cy="890" r="16" fill="#f3df2d" opacity="0.85" />
+            <!-- Upward squeeze arrows -->
+            <path d="M475 948 L475 882" stroke="#f3df2d" stroke-width="9" stroke-linecap="round" />
+            <polygon points="475,866 458,894 492,894" fill="#f3df2d" />
+            <path d="M605 948 L605 882" stroke="#f3df2d" stroke-width="9" stroke-linecap="round" />
+            <polygon points="605,866 588,894 622,894" fill="#f3df2d" />
+          </g>
+
+          <!-- Spark plug flash + combustion burst (local origin centered inside bore!) -->
+          <g transform="translate(540, 868)">
+            <g id="en-spark-fx" opacity="0">
+              <polygon points="0,-32 -20,0 2,-2 -18,38 26,-6 4,-6 22,-32" fill="#fff799" stroke="#181818" stroke-width="4" stroke-linejoin="round" />
+              <circle cx="0" cy="0" r="38" fill="#fff799" opacity="0.65" />
+            </g>
+          </g>
+          <g transform="translate(540, 932)">
+            <g id="en-boom-fx" opacity="0">
+              <path d="M-135,-57 Q-95,-90 -50,-62 Q0,-104 50,-62 Q98,-90 138,-54 Q122,8 142,63 Q80,36 45,86 Q0,33 -45,86 Q-85,36 -140,58 Q-118,3 -135,-57 Z" fill="#dc6e21" stroke="#181818" stroke-width="6" stroke-linejoin="round" />
+              <path d="M-92,-40 Q-45,-74 0,-46 Q45,-74 92,-40 Q78,6 90,36 Q36,10 0,46 Q-38,10 -88,36 Q-72,0 -92,-40 Z" fill="#f3df2d" stroke="#dc6e21" stroke-width="4" />
+              <path d="M0,-2 L0,98" stroke="#ffffff" stroke-width="14" stroke-linecap="round" />
+              <polygon points="0,123 -24,86 24,86" fill="#ffffff" stroke="#181818" stroke-width="4" />
+            </g>
+          </g>
+
+          <!-- Exhaust smoke puffs shooting out right pipe -->
+          <g id="en-exhaust-fx" opacity="0">
+            <circle cx="628" cy="842" r="24" fill="#d9d2c3" stroke="#181818" stroke-width="4" />
+            <circle cx="662" cy="775" r="28" fill="#c7bfb0" stroke="#181818" stroke-width="4" />
+            <circle cx="725" cy="716" r="32" fill="#e6dfd1" stroke="#181818" stroke-width="4" />
+            <circle cx="815" cy="715" r="38" fill="#d9d2c3" stroke="#181818" stroke-width="4" />
+            <circle cx="910" cy="705" r="44" fill="#e6dfd1" stroke="#181818" stroke-width="4" />
+          </g>
+
+          <!-- Intake valve (left) -->
+          <g id="en-valve-in">
+            <rect x="424" y="726" width="16" height="104" fill="#d9dfe0" stroke="#181818" stroke-width="4" />
+            <polygon points="396,826 468,826 452,844 412,844" fill="#59ebb7" stroke="#181818" stroke-width="5" stroke-linejoin="round" />
+          </g>
+          <!-- Exhaust valve (right) -->
+          <g id="en-valve-ex">
+            <rect x="640" y="726" width="16" height="104" fill="#d9dfe0" stroke="#181818" stroke-width="4" />
+            <polygon points="612,826 684,826 668,844 628,844" fill="#dc6e21" stroke="#181818" stroke-width="5" stroke-linejoin="round" />
+          </g>
+
+          <!-- Center Spark Plug -->
+          <g id="en-plug">
+            <rect x="524" y="685" width="32" height="58" rx="6" fill="#f5efe2" stroke="#181818" stroke-width="5" />
+            <rect x="514" y="742" width="52" height="22" rx="4" fill="#9ea6a4" stroke="#181818" stroke-width="5" />
+            <rect x="520" y="764" width="40" height="58" fill="#c7cecc" stroke="#181818" stroke-width="5" />
+            <line x1="540" y1="822" x2="540" y2="838" stroke="#f3df2d" stroke-width="8" stroke-linecap="round" />
+            <rect x="510" y="660" width="60" height="26" rx="10" fill="#d94336" stroke="#181818" stroke-width="5" />
+          </g>
+
+          <!-- Crankcase housing circle -->
+          <circle cx="540" cy="1370" r="185" fill="#46524e" stroke="#181818" stroke-width="9" />
+          <circle cx="540" cy="1370" r="158" fill="#232b28" stroke="#181818" stroke-width="5" />
+
+          <!-- Connecting Rod (updated deterministically via slider-crank math!) -->
+          <line id="en-rod-outline" x1="540" y1="980" x2="540" y2="1270" stroke="#181818" stroke-width="40" stroke-linecap="round" />
+          <line id="en-rod-fill" x1="540" y1="980" x2="540" y2="1270" stroke="#e3b544" stroke-width="26" stroke-linecap="round" />
+
+          <!-- Crankshaft flywheel & pin -->
+          <g id="en-crank">
+            <circle cx="540" cy="1370" r="118" fill="#63706c" stroke="#181818" stroke-width="7" />
+            <circle cx="540" cy="1370" r="102" fill="#4f5b57" stroke="#181818" stroke-width="4" stroke-dasharray="18 14" />
+            <!-- Counterweight lobe -->
+            <path d="M475 1395 Q540 1495 605 1395 L580 1370 L500 1370 Z" fill="#8b9693" stroke="#181818" stroke-width="5" />
+            <circle cx="540" cy="1370" r="24" fill="#d9dfe0" stroke="#181818" stroke-width="5" />
+            <circle id="en-crank-pin" cx="540" cy="1272" r="20" fill="#dc6e21" stroke="#181818" stroke-width="5" />
+          </g>
+
+          <!-- Piston Head (slides smoothly inside bore!) -->
+          <g id="en-piston">
+            <rect x="392" y="880" width="296" height="118" rx="14" fill="#c9d1cf" stroke="#181818" stroke-width="7" />
+            <!-- Compression rings -->
+            <line x1="396" y1="904" x2="684" y2="904" stroke="#181818" stroke-width="6" />
+            <line x1="396" y1="922" x2="684" y2="922" stroke="#181818" stroke-width="6" />
+            <circle cx="540" cy="954" r="22" fill="#e3b544" stroke="#181818" stroke-width="5" />
+          </g>
+        </g>
+        </g>
+
+        <!-- Clean safe-zone pill labels for intake & exhaust (opaque pill, >=30px, clear of pipe strokes!) -->
+        <g data-layout-allow-occlusion="true" data-layout-ignore="true">
+          <rect x="128" y="768" width="166" height="48" rx="24" fill="#181818" stroke="#59ebb7" stroke-width="4" />
+          <text x="211" y="802" text-anchor="middle" font-size="28" font-weight="800" fill="#59ebb7" font-family="Poppins, sans-serif">FUEL+AIR</text>
+          <rect x="786" y="768" width="166" height="48" rx="24" fill="#181818" stroke="#e6dfd1" stroke-width="4" />
+          <text x="869" y="802" text-anchor="middle" font-size="28" font-weight="800" fill="#e6dfd1" font-family="Poppins, sans-serif">EXHAUST</text>
+        </g>
+      </svg>
+
+      <!-- Live phase indicator pill (stays comfortably inside safe area y=525) -->
+      <div class="en-pill-wrap" data-layout-allow-overlap="true">
+        <span id="en-pill-intro" class="en-pill">4-Stroke Engine</span>
+      </div>
+      <div class="en-pill-wrap" data-layout-allow-overlap="true">
+        <span id="en-pill-1" class="en-pill intake">1. INTAKE</span>
+      </div>
+      <div class="en-pill-wrap" data-layout-allow-overlap="true">
+        <span id="en-pill-2" class="en-pill compress">2. COMPRESS</span>
+      </div>
+      <div class="en-pill-wrap" data-layout-allow-overlap="true">
+        <span id="en-pill-3" class="en-pill power">3. POWER!</span>
+      </div>
+      <div class="en-pill-wrap" data-layout-allow-overlap="true">
+        <span id="en-pill-4" class="en-pill exhaust">4. EXHAUST</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Exact deterministic slider-crank kinematics (local t = 0..14.24s, abs t = 8.00..22.24s)
+    // Crank center: (540, 1370), crank radius R = 92, rod length L = 292
+    const cx = 540, cy = 1370, R = 92, L = 292;
+    const pistonEl = document.getElementById("en-piston");
+    const rodOut = document.getElementById("en-rod-outline");
+    const rodFill = document.getElementById("en-rod-fill");
+    const crankEl = document.getElementById("en-crank");
+    const chamberGas = document.getElementById("en-chamber-gas");
+
+    const state = { deg: 0 }; // 0 deg = TDC (top dead center!), 180 = BDC, 360 = TDC, 540 = BDC, 720 = TDC
+    function renderCrank() {
+      const rad = (state.deg * Math.PI) / 180;
+      const pinX = cx + R * Math.sin(rad);
+      const pinY = cy - R * Math.cos(rad);
+      const dx = pinX - cx;
+      const dy = Math.sqrt(Math.max(1, L * L - dx * dx));
+      const wristY = pinY - dy;
+      const shiftY = wristY - 954;
+      pistonEl.setAttribute("transform", `translate(0, ${shiftY.toFixed(2)})`);
+      rodOut.setAttribute("x1", cx);
+      rodOut.setAttribute("y1", wristY.toFixed(2));
+      rodOut.setAttribute("x2", pinX.toFixed(2));
+      rodOut.setAttribute("y2", pinY.toFixed(2));
+      rodFill.setAttribute("x1", cx);
+      rodFill.setAttribute("y1", wristY.toFixed(2));
+      rodFill.setAttribute("x2", pinX.toFixed(2));
+      rodFill.setAttribute("y2", pinY.toFixed(2));
+      crankEl.setAttribute("transform", `rotate(${state.deg.toFixed(2)} ${cx} ${cy})`);
+      const pTop = 880 + shiftY;
+      const chH = Math.max(24, pTop - 832);
+      chamberGas.setAttribute("height", chH.toFixed(2));
+    }
+    renderCrank();
+
+    // Whip-pan entry (local 0.0 -> 0.34s) + gentle camera push-in across scene
+    tl.fromTo("#en-world", { x: 1080, filter: "blur(10px)" }, { x: 0, filter: "blur(0px)", duration: 0.34, ease: "power3.out" }, 0);
+    tl.fromTo("#en-cam", { scale: 0.94, y: 20 }, { scale: 1.02, y: -12, duration: 13.8, ease: "sine.inOut", svgOrigin: "540 1120" }, 0.3);
+
+    // Intro: gentle idle crank turn (0..2.7s = abs 8.0..10.7s); hold pill 1.5s cleanly!
+    tl.fromTo(state, { deg: -360 }, { deg: 0, duration: 2.7, ease: "power1.inOut", onUpdate: renderCrank }, 0);
+    tl.fromTo("#en-pill-intro", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(2.2)" }, 0.95);
+    tl.to("#en-pill-intro", { opacity: 0, duration: 0.16 }, 2.52);
+
+    // Stroke 1: INTAKE (local 2.70..6.00s = abs 10.70..14.00s -> deg 0 -> 180)
+    tl.to(state, { deg: 180, duration: 3.30, ease: "sine.inOut", onUpdate: renderCrank }, 2.70);
+    tl.fromTo("#en-pill-1", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2.2)" }, 2.75);
+    tl.to("#en-pill-1", { opacity: 0, duration: 0.16 }, 5.82);
+    tl.fromTo("#en-valve-in", { y: 0 }, { y: 34, duration: 0.35, ease: "power2.out" }, 2.85);
+    tl.to("#en-valve-in", { y: 0, duration: 0.35, ease: "power2.in" }, 5.65);
+    tl.to("#en-chamber-gas", { fill: "#59ebb7", opacity: 0.42, duration: 0.4 }, 2.85);
+    tl.fromTo("#en-air-stream", { opacity: 0, y: -18 }, { opacity: 1, y: 12, duration: 0.65, ease: "power2.out" }, 3.10);
+    tl.to("#en-air-stream", { y: 52, duration: 2.1, ease: "none" }, 3.75);
+    tl.to("#en-air-stream", { opacity: 0, duration: 0.25 }, 5.85);
+
+    // Stroke 2: COMPRESSION (local 6.00..8.14s = abs 14.00..16.14s -> deg 180 -> 360)
+    tl.to(state, { deg: 360, duration: 2.14, ease: "sine.inOut", onUpdate: renderCrank }, 6.00);
+    tl.fromTo("#en-pill-2", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2.2)" }, 6.04);
+    tl.to("#en-pill-2", { opacity: 0, duration: 0.16 }, 7.98);
+    tl.to("#en-chamber-gas", { fill: "#f3df2d", opacity: 0.68, duration: 1.6, ease: "power2.in" }, 6.10);
+    tl.fromTo("#en-compress-glow", { opacity: 0, y: 20 }, { opacity: 1, y: -8, duration: 0.9, ease: "power2.out" }, 6.45);
+    tl.to("#en-compress-glow", { opacity: 0, duration: 0.2 }, 8.05);
+
+    // Stroke 3: SPARK & POWER! (local 8.14..12.48s = abs 16.14..20.48s)
+    tl.fromTo("#en-pill-3", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2.4)" }, 8.18);
+    tl.to("#en-pill-3", { opacity: 0, duration: 0.16 }, 12.28);
+    tl.fromTo("#en-spark-fx", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1.15, duration: 0.14, ease: "power4.out", transformOrigin: "50% 50%" }, 9.06);
+    tl.to("#en-spark-fx", { opacity: 0, duration: 0.35, ease: "power2.out" }, 9.75);
+    tl.to(state, { deg: 368, duration: 2.25, ease: "none", onUpdate: renderCrank }, 8.14);
+    tl.to(state, { deg: 540, duration: 0.95, ease: "power3.out", onUpdate: renderCrank }, 10.40);
+    tl.to(state, { deg: 552, duration: 1.0, ease: "none", onUpdate: renderCrank }, 11.35);
+    tl.to("#en-chamber-gas", { fill: "#dc6e21", opacity: 0.85, duration: 0.14 }, 10.40);
+    tl.fromTo("#en-boom-fx", { opacity: 0, scale: 0.45 }, { opacity: 1, scale: 1.05, duration: 0.22, ease: "back.out(2.2)", transformOrigin: "50% 50%" }, 10.40);
+    // Separate #en-shake wrapper handles micro camera shake cleanly with zero overlap!
+    tl.fromTo("#en-shake", { y: 0 }, { y: 18, duration: 0.06, ease: "power2.out" }, 10.42);
+    tl.to("#en-shake", { y: -10, duration: 0.08, ease: "power2.inOut" }, 10.48);
+    tl.to("#en-shake", { y: 0, duration: 0.12, ease: "power2.out" }, 10.56);
+    tl.to("#en-boom-fx", { opacity: 0, scale: 1.15, duration: 0.55, ease: "power2.in" }, 11.75);
+
+    // Stroke 4: EXHAUST (local 12.48..14.24s = abs 20.48..22.24s -> deg 552 -> 720)
+    tl.to(state, { deg: 720, duration: 1.55, ease: "sine.inOut", onUpdate: renderCrank }, 12.48);
+    tl.fromTo("#en-pill-4", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.20, ease: "back.out(2.2)" }, 12.50);
+    tl.to("#en-chamber-gas", { fill: "#cfc7b7", opacity: 0.35, duration: 0.35 }, 12.52);
+    tl.fromTo("#en-valve-ex", { y: 0 }, { y: 34, duration: 0.25, ease: "power2.out" }, 12.52);
+    tl.to("#en-valve-ex", { y: 0, duration: 0.25, ease: "power2.in" }, 13.85);
+    tl.fromTo("#en-exhaust-fx", { opacity: 0, x: -24, y: 18 }, { opacity: 1, x: 40, y: -22, duration: 1.25, ease: "power2.out" }, 12.60);
+
+    // Whip-pan exit right into gearbox
+    tl.to("#en-world", { x: -1120, filter: "blur(10px)", duration: 0.28, ease: "power3.in" }, 13.94);
+
+    window.__timelines["scene-engine"] = tl;
+  </script>
+</template>

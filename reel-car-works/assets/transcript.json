@@ -1,0 +1,259 @@
+{
+  "language": "hi-Latn (Hinglish)",
+  "source": "openai-whisper small (word_timestamps=True) aligned positionally to Roman Hinglish script; crankshaft slice (22.05-24.80s) re-timed with Whisper initial_prompt",
+  "duration": 29.42,
+  "groups": [
+    {
+      "id": "g01",
+      "start": 0.16,
+      "end": 1.26,
+      "words": [
+        { "id": "w00", "text": "Ek", "start": 0.18, "end": 0.44, "kw": false },
+        { "id": "w01", "text": "lakdi", "start": 0.44, "end": 0.78, "kw": true },
+        { "id": "w02", "text": "ki", "start": 0.78, "end": 0.96, "kw": false },
+        { "id": "w03", "text": "gaadi", "start": 0.96, "end": 1.26, "kw": true }
+      ]
+    },
+    {
+      "id": "g02",
+      "start": 1.26,
+      "end": 2.54,
+      "words": [
+        { "id": "w04", "text": "mein", "start": 1.26, "end": 1.46, "kw": false },
+        { "id": "w05", "text": "chaar", "start": 1.46, "end": 1.72, "kw": true },
+        { "id": "w06", "text": "pahiye", "start": 1.72, "end": 2.06, "kw": true },
+        { "id": "w07", "text": "lagao,", "start": 2.06, "end": 2.46, "kw": false }
+      ]
+    },
+    {
+      "id": "g03",
+      "start": 2.60,
+      "end": 3.92,
+      "words": [
+        { "id": "w08", "text": "aur", "start": 2.62, "end": 2.78, "kw": false },
+        { "id": "w09", "text": "peeche", "start": 2.78, "end": 3.12, "kw": false },
+        { "id": "w10", "text": "se", "start": 3.12, "end": 3.30, "kw": false },
+        { "id": "w11", "text": "dhakka", "start": 3.30, "end": 3.62, "kw": true },
+        { "id": "w12", "text": "do.", "start": 3.62, "end": 3.80, "kw": false }
+      ]
+    },
+    {
+      "id": "g04",
+      "start": 3.98,
+      "end": 5.36,
+      "words": [
+        { "id": "w13", "text": "Lo", "start": 4.00, "end": 4.14, "kw": false },
+        { "id": "w14", "text": "bhai,", "start": 4.14, "end": 4.46, "kw": false },
+        { "id": "w15", "text": "car", "start": 4.66, "end": 4.88, "kw": true },
+        { "id": "w16", "text": "taiyaar!", "start": 4.88, "end": 5.28, "kw": true }
+      ]
+    },
+    {
+      "id": "g05",
+      "start": 5.40,
+      "end": 6.90,
+      "words": [
+        { "id": "w17", "text": "Par", "start": 5.42, "end": 5.54, "kw": false },
+        { "id": "w18", "text": "do", "start": 5.54, "end": 5.74, "kw": false },
+        { "id": "w19", "text": "kadam", "start": 5.74, "end": 6.06, "kw": false },
+        { "id": "w20", "text": "baad", "start": 6.06, "end": 6.36, "kw": false },
+        { "id": "w21", "text": "ruk", "start": 6.36, "end": 6.54, "kw": true },
+        { "id": "w22", "text": "gayi,", "start": 6.54, "end": 6.80, "kw": true }
+      ]
+    },
+    {
+      "id": "g06",
+      "start": 6.96,
+      "end": 7.90,
+      "words": [
+        { "id": "w23", "text": "kyunki", "start": 6.98, "end": 7.32, "kw": false },
+        { "id": "w24", "text": "thak", "start": 7.32, "end": 7.60, "kw": true },
+        { "id": "w25", "text": "gaye.", "start": 7.60, "end": 7.82, "kw": true }
+      ]
+    },
+    {
+      "id": "g07",
+      "start": 7.94,
+      "end": 9.70,
+      "words": [
+        { "id": "w26", "text": "Isliye", "start": 7.94, "end": 8.30, "kw": false },
+        { "id": "w27", "text": "bonnet", "start": 8.30, "end": 8.60, "kw": true },
+        { "id": "w28", "text": "ke", "start": 8.60, "end": 8.80, "kw": false },
+        { "id": "w29", "text": "neeche", "start": 8.80, "end": 9.12, "kw": false },
+        { "id": "w30", "text": "chhupa", "start": 9.12, "end": 9.46, "kw": true },
+        { "id": "w31", "text": "hai", "start": 9.46, "end": 9.64, "kw": false }
+      ]
+    },
+    {
+      "id": "g08",
+      "start": 9.74,
+      "end": 10.68,
+      "words": [
+        { "id": "w32", "text": "chaar", "start": 9.76, "end": 10.00, "kw": true },
+        { "id": "w33", "text": "stroke", "start": 10.00, "end": 10.36, "kw": true },
+        { "id": "w34", "text": "engine!", "start": 10.36, "end": 10.68, "kw": true }
+      ]
+    },
+    {
+      "id": "g09",
+      "start": 10.68,
+      "end": 12.22,
+      "words": [
+        { "id": "w35", "text": "Pehle", "start": 10.68, "end": 11.18, "kw": false },
+        { "id": "w36", "text": "piston", "start": 11.18, "end": 11.50, "kw": true },
+        { "id": "w37", "text": "neeche", "start": 11.50, "end": 11.88, "kw": true },
+        { "id": "w38", "text": "jaake", "start": 11.88, "end": 12.22, "kw": false }
+      ]
+    },
+    {
+      "id": "g10",
+      "start": 12.22,
+      "end": 13.96,
+      "words": [
+        { "id": "w39", "text": "hawa", "start": 12.22, "end": 12.54, "kw": true },
+        { "id": "w40", "text": "aur", "start": 12.54, "end": 12.80, "kw": false },
+        { "id": "w41", "text": "petrol", "start": 12.80, "end": 13.24, "kw": true },
+        { "id": "w42", "text": "kheenchta", "start": 13.24, "end": 13.70, "kw": false },
+        { "id": "w43", "text": "hai,", "start": 13.70, "end": 13.88, "kw": false }
+      ]
+    },
+    {
+      "id": "g11",
+      "start": 14.02,
+      "end": 14.92,
+      "words": [
+        { "id": "w44", "text": "phir", "start": 14.04, "end": 14.20, "kw": false },
+        { "id": "w45", "text": "upar", "start": 14.20, "end": 14.54, "kw": true },
+        { "id": "w46", "text": "jaake", "start": 14.54, "end": 14.92, "kw": false }
+      ]
+    },
+    {
+      "id": "g12",
+      "start": 14.92,
+      "end": 16.06,
+      "words": [
+        { "id": "w47", "text": "zor", "start": 14.92, "end": 15.18, "kw": true },
+        { "id": "w48", "text": "se", "start": 15.18, "end": 15.36, "kw": false },
+        { "id": "w49", "text": "dabata", "start": 15.36, "end": 15.78, "kw": true },
+        { "id": "w50", "text": "hai.", "start": 15.78, "end": 15.94, "kw": false }
+      ]
+    },
+    {
+      "id": "g13",
+      "start": 16.12,
+      "end": 17.06,
+      "words": [
+        { "id": "w51", "text": "Spark", "start": 16.14, "end": 16.50, "kw": true },
+        { "id": "w52", "text": "plug", "start": 16.50, "end": 16.80, "kw": true },
+        { "id": "w53", "text": "ek", "start": 16.80, "end": 17.06, "kw": false }
+      ]
+    },
+    {
+      "id": "g14",
+      "start": 17.06,
+      "end": 18.22,
+      "words": [
+        { "id": "w54", "text": "chingari", "start": 17.06, "end": 17.48, "kw": true },
+        { "id": "w55", "text": "maarta", "start": 17.48, "end": 17.90, "kw": false },
+        { "id": "w56", "text": "hai,", "start": 17.90, "end": 18.12, "kw": false }
+      ]
+    },
+    {
+      "id": "g15",
+      "start": 18.28,
+      "end": 19.26,
+      "words": [
+        { "id": "w57", "text": "aur", "start": 18.30, "end": 18.44, "kw": false },
+        { "id": "w58", "text": "dhamaka", "start": 18.44, "end": 18.88, "kw": true },
+        { "id": "w59", "text": "piston", "start": 18.88, "end": 19.26, "kw": false }
+      ]
+    },
+    {
+      "id": "g16",
+      "start": 19.26,
+      "end": 20.46,
+      "words": [
+        { "id": "w60", "text": "ko", "start": 19.26, "end": 19.42, "kw": false },
+        { "id": "w61", "text": "neeche", "start": 19.42, "end": 19.80, "kw": true },
+        { "id": "w62", "text": "phekta", "start": 19.80, "end": 20.20, "kw": true },
+        { "id": "w63", "text": "hai!", "start": 20.20, "end": 20.38, "kw": false }
+      ]
+    },
+    {
+      "id": "g17",
+      "start": 20.50,
+      "end": 21.38,
+      "words": [
+        { "id": "w64", "text": "Phir", "start": 20.52, "end": 20.70, "kw": false },
+        { "id": "w65", "text": "dhuaan", "start": 20.70, "end": 20.98, "kw": true },
+        { "id": "w66", "text": "bahar", "start": 20.98, "end": 21.38, "kw": false }
+      ]
+    },
+    {
+      "id": "g18",
+      "start": 21.38,
+      "end": 22.18,
+      "words": [
+        { "id": "w67", "text": "nikal", "start": 21.38, "end": 21.64, "kw": true },
+        { "id": "w68", "text": "jaata", "start": 21.64, "end": 21.96, "kw": false },
+        { "id": "w69", "text": "hai.", "start": 21.96, "end": 22.14, "kw": false }
+      ]
+    },
+    {
+      "id": "g19",
+      "start": 22.22,
+      "end": 23.53,
+      "words": [
+        { "id": "w70", "text": "Crankshaft", "start": 22.24, "end": 22.91, "kw": true },
+        { "id": "w71", "text": "is", "start": 22.91, "end": 23.13, "kw": false },
+        { "id": "w72", "text": "jhatke", "start": 23.13, "end": 23.53, "kw": true }
+      ]
+    },
+    {
+      "id": "g20",
+      "start": 23.53,
+      "end": 24.67,
+      "words": [
+        { "id": "w73", "text": "ko", "start": 23.53, "end": 23.71, "kw": false },
+        { "id": "w74", "text": "gol", "start": 23.71, "end": 23.95, "kw": true },
+        { "id": "w75", "text": "ghumata", "start": 23.95, "end": 24.41, "kw": true },
+        { "id": "w76", "text": "hai.", "start": 24.41, "end": 24.67, "kw": false }
+      ]
+    },
+    {
+      "id": "g21",
+      "start": 24.68,
+      "end": 26.68,
+      "words": [
+        { "id": "w77", "text": "Gearbox", "start": 24.68, "end": 25.30, "kw": true },
+        { "id": "w78", "text": "power", "start": 25.30, "end": 25.66, "kw": true },
+        { "id": "w79", "text": "control", "start": 25.66, "end": 26.08, "kw": true },
+        { "id": "w80", "text": "karta", "start": 26.08, "end": 26.40, "kw": false },
+        { "id": "w81", "text": "hai.", "start": 26.40, "end": 26.62, "kw": false }
+      ]
+    },
+    {
+      "id": "g22",
+      "start": 26.72,
+      "end": 28.26,
+      "words": [
+        { "id": "w82", "text": "Aur", "start": 26.74, "end": 26.92, "kw": false },
+        { "id": "w83", "text": "bas,", "start": 26.92, "end": 27.16, "kw": false },
+        { "id": "w84", "text": "pahiye", "start": 27.16, "end": 27.66, "kw": true },
+        { "id": "w85", "text": "ghoomte", "start": 27.66, "end": 28.04, "kw": true },
+        { "id": "w86", "text": "hain,", "start": 28.04, "end": 28.18, "kw": false }
+      ]
+    },
+    {
+      "id": "g23",
+      "start": 28.34,
+      "end": 29.88,
+      "words": [
+        { "id": "w87", "text": "aur", "start": 28.38, "end": 28.56, "kw": false },
+        { "id": "w88", "text": "car", "start": 28.56, "end": 28.80, "kw": true },
+        { "id": "w89", "text": "bhaagti", "start": 28.80, "end": 29.22, "kw": true },
+        { "id": "w90", "text": "hai!", "start": 29.22, "end": 29.42, "kw": false }
+      ]
+    }
+  ]
+}
